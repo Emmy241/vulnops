@@ -1,0 +1,29 @@
+<report id="a1" format_id="a994b278-1f62-11e1-96ac-406186ea4fc5" extension="xml" content_type="text/xml">
+  <report id="a1">
+    <scan_start>2026-12-01T10:00:00Z</scan_start>
+    <host><ip>10.10.20.10</ip></host>
+    <host><ip>10.10.10.10</ip></host>
+    <results>
+      <result id="r1">
+        <name>OpenSSH Multiple Vulnerabilities</name>
+        <host>10.10.20.10<hostname>pw-secops</hostname></host>
+        <port>22/tcp</port>
+        <nvt oid="1.3.6.1.4.1.25623.1.0.999001"><name>OpenSSH Multiple Vulnerabilities</name>
+          <refs><ref type="cve" id="CVE-2024-6387"/><ref type="url" id="https://example.invalid"/></refs>
+          <solution type="VendorFix">Update OpenSSH to 9.8p1 or later.</solution></nvt>
+        <severity>8.1</severity><threat>High</threat><description>Installed version: 8.9p1</description>
+      </result>
+      <result id="r2">
+        <name>TCP timestamps</name>
+        <host>10.10.10.10</host><port>general/tcp</port>
+        <nvt oid="1.3.6.1.4.1.25623.1.0.80091"><name>TCP timestamps</name><refs/></nvt>
+        <severity>2.6</severity><threat>Low</threat>
+      </result>
+      <result id="r3">
+        <name>OS Detection</name><host>10.10.10.10</host><port>general/tcp</port>
+        <nvt oid="1.3.6.1.4.1.25623.1.0.105937"><name>OS Detection</name></nvt>
+        <severity>0.0</severity><threat>Log</threat>
+      </result>
+    </results>
+  </report>
+</report>

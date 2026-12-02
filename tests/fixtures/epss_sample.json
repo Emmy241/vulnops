@@ -1,0 +1,7 @@
+{"_comment": "Test fixture in the FIRST EPSS API format. Scores are illustrative test values.",
+ "status": "OK", "data": [
+  {"cve": "CVE-2011-2523", "epss": "0.92", "percentile": "0.99", "date": "2026-12-01"},
+  {"cve": "CVE-2012-1823", "epss": "0.94", "percentile": "0.99", "date": "2026-12-01"},
+  {"cve": "CVE-2007-2446", "epss": "0.03", "percentile": "0.85", "date": "2026-12-01"},
+  {"cve": "CVE-2024-6387", "epss": "0.40", "percentile": "0.97", "date": "2026-12-01"}
+ ]}

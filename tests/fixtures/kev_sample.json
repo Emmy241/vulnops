@@ -1,0 +1,5 @@
+{"_comment": "Test fixture in the CISA KEV feed format. Entries are illustrative test data, not a copy of the live catalog.",
+ "catalogVersion": "test", "vulnerabilities": [
+  {"cveID": "CVE-2012-1823", "vendorProject": "PHP", "product": "PHP", "vulnerabilityName": "PHP CGI code execution", "dateAdded": "2022-03-25", "dueDate": "2022-04-15", "knownRansomwareCampaignUse": "Unknown"},
+  {"cveID": "CVE-2024-6387", "vendorProject": "OpenBSD", "product": "OpenSSH", "vulnerabilityName": "test entry", "dateAdded": "2026-01-01", "dueDate": "2026-01-22", "knownRansomwareCampaignUse": "Known"}
+ ]}

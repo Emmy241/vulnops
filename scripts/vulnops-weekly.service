@@ -1,0 +1,10 @@
+[Unit]
+Description=VulnOps weekly scan, ingest, enrich and report
+After=docker.service network-online.target
+
+[Service]
+Type=oneshot
+User=vulnops
+WorkingDirectory=/opt/vulnops
+EnvironmentFile=/etc/vulnops.env
+ExecStart=/opt/vulnops/scripts/weekly-cycle.sh

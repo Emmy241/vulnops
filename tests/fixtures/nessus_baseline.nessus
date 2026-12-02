@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<NessusClientData_v2>
+<Report name="lab-weekly-baseline">
+<ReportHost name="10.10.10.20"><HostProperties>
+<tag name="host-ip">10.10.10.20</tag><tag name="netbios-name">PW-LEGACY</tag>
+<tag name="HOST_END_TIMESTAMP">1764504000</tag></HostProperties>
+<ReportItem port="21" svc_name="ftp" protocol="tcp" severity="4" pluginID="55523" pluginName="vsftpd Smiley Face Backdoor">
+<cvss3_base_score>9.8</cvss3_base_score><cve>CVE-2011-2523</cve><synopsis>The FTP service has a backdoor.</synopsis><solution>Upgrade vsftpd or remove the service.</solution></ReportItem>
+<ReportItem port="80" svc_name="www" protocol="tcp" severity="3" pluginID="59088" pluginName="PHP CGI Query String Code Execution">
+<cvss3_base_score>9.8</cvss3_base_score><cve>CVE-2012-1823</cve><synopsis>PHP CGI allows code execution.</synopsis><solution>Upgrade PHP.</solution></ReportItem>
+<ReportItem port="445" svc_name="cifs" protocol="tcp" severity="3" pluginID="25216" pluginName="Samba NDR MS-RPC Request Heap-Based Remote Buffer Overflow">
+<cvss_base_score>7.5</cvss_base_score><cve>CVE-2007-2446</cve><synopsis>Samba overflow.</synopsis><solution>Upgrade Samba.</solution></ReportItem>
+<ReportItem port="22" svc_name="ssh" protocol="tcp" severity="2" pluginID="70658" pluginName="SSH Server CBC Mode Ciphers Enabled">
+<synopsis>Weak ciphers.</synopsis><solution>Disable CBC ciphers.</solution></ReportItem>
+<ReportItem port="0" svc_name="general" protocol="tcp" severity="0" pluginID="19506" pluginName="Nessus Scan Information"><synopsis>info</synopsis></ReportItem>
+</ReportHost>
+<ReportHost name="10.10.10.10"><HostProperties>
+<tag name="host-ip">10.10.10.10</tag><tag name="netbios-name">PW-WIN</tag>
+<tag name="HOST_END_TIMESTAMP">1764504100</tag></HostProperties>
+<ReportItem port="445" svc_name="cifs" protocol="tcp" severity="2" pluginID="57608" pluginName="SMB Signing not required">
+<cvss3_base_score>5.3</cvss3_base_score><synopsis>Signing not required.</synopsis><solution>Enforce SMB signing.</solution></ReportItem>
+</ReportHost>
+</Report>
+</NessusClientData_v2>

@@ -1,0 +1,8 @@
+# Asset context for prioritisation. Keys are IPs or CIDRs; the most specific match wins.
+# criticality: low | medium | high    exposure: internal | internet
+assets:
+  10.10.10.0/24:  { name: lan-default,  criticality: medium, exposure: internal, owner: it-ops }
+  10.10.10.1/32:  { name: pw-fw,        criticality: high,   exposure: internet, owner: network }
+  10.10.10.10/32: { name: pw-win,       criticality: medium, exposure: internal, owner: it-ops }
+  10.10.10.20/32: { name: pw-legacy,    criticality: medium, exposure: internal, owner: app-team }
+  10.10.20.10/32: { name: pw-secops,    criticality: high,   exposure: internal, owner: security }

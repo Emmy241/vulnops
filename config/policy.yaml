@@ -1,0 +1,9 @@
+# Remediation SLAs in days from first detection, per priority tier.
+sla_days:
+  P1: 7      # actively exploited (CISA KEV) or critical + likely exploited
+  P2: 30
+  P3: 90
+  P4: 180
+# EPSS probability thresholds (chance of exploitation in the next 30 days)
+epss_high: 0.10
+epss_medium: 0.05

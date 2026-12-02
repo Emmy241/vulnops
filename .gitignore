@@ -1,0 +1,10 @@
+*.db
+inbox/
+archive/
+reports/
+tickets/
+*.env
+__pycache__/
+*.egg-info/
+.venv/
+build/

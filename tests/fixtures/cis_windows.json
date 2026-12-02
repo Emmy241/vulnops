@@ -1,0 +1,6 @@
+{"host": "10.10.10.10", "hostname": "pw-win", "benchmark": "CIS Microsoft Windows 11 Enterprise (VulnOps subset)",
+ "scanned_at": "2026-12-01T09:00:00Z",
+ "checks": [
+  {"id": "18.3.3", "title": "SMBv1 client driver disabled", "status": "fail", "severity": "high", "expected": "Disabled", "actual": "Enabled", "remediation": "Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol"},
+  {"id": "18.6.4.1", "title": "LLMNR turned off", "status": "pass", "severity": "medium", "expected": "0", "actual": "0", "remediation": ""}
+ ]}
